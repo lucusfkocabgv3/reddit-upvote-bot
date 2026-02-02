@@ -54,7 +54,7 @@ This repository **does not** automate voting or account actions.
 
 ---
 
-## How It Works (with Safety Controls)
+## How It Works
 
 | Step | Operation | Safety Control |
 |---|---|---|
